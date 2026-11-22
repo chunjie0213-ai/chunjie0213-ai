@@ -2,7 +2,7 @@
 
 Software Engineering (Honours) student at TAR UMT, Malaysia. 1st Place, TAR UMT Top Coder 2026.
 
-I build full-stack web apps, backend services, computer vision pipelines, and workflow automation tools. Currently seeking a Software Engineering, Full-Stack, Backend, or QA Automation internship (June to October 2027).
+I build full-stack web apps, backend services, computer vision pipelines, and workflow automation tools. Currently seeking a Software Engineering, Full-Stack, Backend, or QA Automation internship 5 months (May to November 2027).
 
 ## Featured projects
 
