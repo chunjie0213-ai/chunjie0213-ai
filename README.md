@@ -10,7 +10,7 @@ I build web platforms with Next.js and Supabase, Flutter apps, and small tools t
 
 | Project | Stack | My part |
 |---|---|---|
-| [MYLawatan](https://github.com/TanZhengYang0912/MyWisata-Malaysia-Tourism-Portal) (final-year project, team of 4) | Next.js, TypeScript, Supabase, Stripe | Vendor and outlet module, event staff scanning with server-side permission checks, and QA |
+| [MYLawatan](https://mylawatan.my) (final-year project, team of 4) | Next.js, TypeScript, Supabase, Stripe | Vendor and outlet module, event staff scanning with server-side permission checks, and QA |
 | [TrueBites](https://github.com/chunjie0213-ai/TrueBites) (team of 6) | React, Express, Supabase, Groq | Pipeline that turns food videos into vendor drafts for an admin to review, and community suggestions |
 | [mySumber](https://github.com/chunjie0213-ai/mySumber) (team of 4) | Flutter, Supabase | Equipment dataset, usage comparison, admin dashboard, and moving the AI analysis to the server |
 | [HRIPCB Preprocessing Lab](https://github.com/chunjie0213-ai/HRIPCB-Preprocessing-Lab) (team of 4) | Python, OpenCV, YOLOv8, Streamlit | Gaussian and BBHE experiments, and the Streamlit inspection app |
@@ -19,7 +19,7 @@ I build web platforms with Next.js and Supabase, Flutter apps, and small tools t
 ## More projects
 
 - [TAR UMT AI Chatbot](https://github.com/chunjie0213-ai/tarumt-ai-chatbot) (solo): offline desktop assistant that answers campus questions, built with Keras and Tkinter.
-- [Obesity Level Prediction](https://github.com/chunjie0213-ai/obesity-level-prediction) (team): four tree-based models compared in a Streamlit app.
+- [Obesity Level Prediction](https://github.com/chunjie0213-ai/obesity-level-prediction) (team): four tree-based models compared in a Streamlit app. I built the decision tree.
 - [Library Management System](https://github.com/chunjie0213-ai/TARUMT-Library-System) (team of 4): Java console app built on our own hash map and linked list. I built borrowing and booking.
 - [HomeZ](https://github.com/chunjie0213-ai/homez-ecommerce) (team of 5): PHP and MySQL shop. I built user management.
 - [2027 Feng Shui Compass](https://github.com/chunjie0213-ai/fengshui-compass-2027) (solo): single-page compass that uses the phone's sensor. [Open it](https://chunjie0213-ai.github.io/fengshui-compass-2027/).
