@@ -1,37 +1,37 @@
 # Tan Chun Jie
 
-Final-year Software Engineering (Honours) student at TAR UMT, Kuala Lumpur, Malaysia (graduating November 2027). Top Coders Malaysia 2026 — TAR UMT Campus Champion (1st Place, advancing to National Grand Finals).
+Software Engineering (Honours) student at TAR UMT, Kuala Lumpur, graduating in November 2027. First place, TAR UMT Top Coder 2026.
 
-I build Next.js and Supabase web platforms, Flutter apps, and reproducible computer vision pipelines. Currently seeking a 5-month Software Engineering, Full-Stack, Backend, or Applied AI internship (June to November 2027).
+I build web platforms with Next.js and Supabase, Flutter apps, and small tools that automate everyday work. I am looking for a software engineering, full-stack, backend or QA automation internship from June to November 2027.
 
-Portfolio: [tanchunjie.vercel.app](https://tanchunjie.vercel.app)
+[Portfolio](https://tanchunjie.vercel.app) · [LinkedIn](https://www.linkedin.com/in/tanchunjie-profile) · chunjie0213@gmail.com
 
 ## Selected projects
 
-| Project | Stack | What I built |
+| Project | Stack | My part |
 |---|---|---|
-| [MYLawatan](https://github.com/chunjie0213-ai/MyWisata-Malaysia-Tourism-Portal) *(Team FYP)* | Next.js, TypeScript, Supabase, Stripe, Playwright | Team Lead & Vendor/Outlet Module Owner — Vendor & Multi-Outlet Studio, stall-scoped pop-up event staff QR & Code 128 verification with server-side PostgreSQL RLS and Stripe webhook idempotency, plus Playwright/Vitest QA contract suites |
-| [HRIPCB Vision Lab](https://github.com/chunjie0213-ai/HRIPCB-Preprocessing-Lab) *(Team)* | Python, OpenCV, YOLOv8s, PyTorch, Streamlit | Gaussian + BBHE preprocessing pipeline (`member1`) across 179 controlled runs on a frozen YOLOv8s detector at 1024px (0.9666 validation F1, 0.5235 mAP@50-95, 55.54 dB PSNR), plus Streamlit batch inspection app |
-| [mySumber](https://github.com/chunjie0213-ai/mySumber) *(Team)* | Flutter, Dart, Supabase, Edge Functions, Groq | Three-role utility & water-leak monitoring app — preview-before-write CSV equipment importer, 14-state Malaysian baseline variance comparison (m³ / kWh), admin dashboard, and server-side Edge Function + Groq AI root-cause analysis (zero client LLM keys) |
-| [ConstructGuard](https://github.com/chunjie0213-ai/EcoSec-ConstructGuard) *(Hackathon)* | React, FastAPI, Python, Tailwind CSS, ApexCharts | ImagineHack 2026 (HILTI Track) cloud security & carbon-waste command center — Unified Risk-Energy Score (URES), Duty/Off-Duty context engine, 3-tier remediation gate, and FastAPI live HTTP flood middleware |
+| [MYLawatan](https://github.com/TanZhengYang0912/MyWisata-Malaysia-Tourism-Portal) (final-year project, team of 4) | Next.js, TypeScript, Supabase, Stripe | Vendor and outlet module, event staff scanning with server-side permission checks, and QA |
+| [TrueBites](https://github.com/chunjie0213-ai/TrueBites) (team of 6) | React, Express, Supabase, Groq | Pipeline that turns food videos into vendor drafts for an admin to review, and community suggestions |
+| [mySumber](https://github.com/chunjie0213-ai/mySumber) (team of 4) | Flutter, Supabase | Equipment dataset, usage comparison, admin dashboard, and moving the AI analysis to the server |
+| [HRIPCB Preprocessing Lab](https://github.com/chunjie0213-ai/HRIPCB-Preprocessing-Lab) (team of 4) | Python, OpenCV, YOLOv8, Streamlit | Gaussian and BBHE experiments, and the Streamlit inspection app |
+| [ConstructGuard](https://github.com/chunjie0213-ai/EcoSec-ConstructGuard) (team hackathon prototype) | React, FastAPI | Cloud security and energy dashboard running on simulated data |
 
-## Other public projects
+## More projects
 
-- [TrueBites](https://github.com/chunjie0213-ai/TrueBites) *(Team)*: Melaka food discovery and PostGIS/Haversine route planner (React, Node.js/Express, Supabase PostGIS, Groq, Google Maps) — owned the `yt-dlp` + Whisper + Groq AI video-to-vendor extraction pipeline (602 TikTok/YouTube vlogs) with human-in-the-loop admin moderation and community vendor suggestions.
-- [TAR UMT AI Chatbot](https://github.com/chunjie0213-ai/tarumt-ai-chatbot) *(Solo)*: Offline desktop campus assistant (Python, TensorFlow/Keras, TF-IDF, Tkinter) with a tuned `[256→128→64]` DNN (93.10% 5-fold CV accuracy across 50 facility intents), `difflib` fuzzy typo recovery, and non-blocking worker threads.
-- [Obesity Risk Benchmark](https://github.com/chunjie0213-ai/obesity-level-prediction) *(Team)*: Leakage-free health risk Streamlit app (Python, Random Forest, LightGBM, XGBoost, Streamlit) comparing four tree models (87.23% Random Forest, 86.52% LightGBM) across 13 lifestyle habits without BMI leakage.
-- [TAR UMT Library Engine](https://github.com/chunjie0213-ai/TARUMT-Library-System) *(Team)*: Java 17 console library system built from scratch on custom O(1) `HashMap`, `LinkedHashMap`, and doubly `LinkedList` ADTs with flat-file `.dat` DAO persistence (Borrowing & Booking subsystem).
-- [HomeZ Storefront](https://github.com/chunjie0213-ai/homez-ecommerce) *(Team)*: Home appliance storefront (PHP 8, MySQL PDO, JavaScript, Stripe, PHPMailer) — owned User Management and 3-role session authentication (registration, prepared statements, PHPMailer tokenized password recovery, and Google reCAPTCHA).
+- [TAR UMT AI Chatbot](https://github.com/chunjie0213-ai/tarumt-ai-chatbot) (solo): offline desktop assistant that answers campus questions, built with Keras and Tkinter.
+- [Obesity Level Prediction](https://github.com/chunjie0213-ai/obesity-level-prediction) (team): four tree-based models compared in a Streamlit app.
+- [Library Management System](https://github.com/chunjie0213-ai/TARUMT-Library-System) (team of 4): Java console app built on our own hash map and linked list. I built borrowing and booking.
+- [HomeZ](https://github.com/chunjie0213-ai/homez-ecommerce) (team of 5): PHP and MySQL shop. I built user management.
+- [2027 Feng Shui Compass](https://github.com/chunjie0213-ai/fengshui-compass-2027) (solo): single-page compass that uses the phone's sensor. [Open it](https://chunjie0213-ai.github.io/fengshui-compass-2027/).
 
-## Core stack
+## Open source
 
-- **Frontend & Interaction:** React, Next.js, TypeScript, Tailwind CSS, Framer Motion, Playwright
-- **Full-Stack & Mobile:** Flutter, Dart, Node.js / Express, FastAPI (Python), Java 17, PHP 8, Stripe
-- **Data & Cloud Security:** Supabase (PostgreSQL, Auth, Row-Level Security, PostGIS, Edge Functions), MySQL (PDO)
-- **Applied AI & Computer Vision:** OpenCV, YOLOv8s, PyTorch, TensorFlow / Keras, Groq LLM & Whisper, scikit-learn, LightGBM, XGBoost, Streamlit
+Pull requests to [GeminiDock](https://github.com/hejingzhouai/geminidock), a macOS command-line and MCP bridge for the Gemini desktop app. They fix model switching and new conversations when the app runs in English:
+[#23](https://github.com/hejingzhouai/geminidock/pull/23), [#24](https://github.com/hejingzhouai/geminidock/pull/24) and [#25](https://github.com/hejingzhouai/geminidock/pull/25).
 
-## Contact
+## Tools I use
 
-- Portfolio: [tanchunjie.vercel.app](https://tanchunjie.vercel.app)
-- LinkedIn: [linkedin.com/in/tanchunjie-profile](https://www.linkedin.com/in/tanchunjie-profile)
-- Email: chunjie0213@gmail.com
+- **Web and mobile:** TypeScript, React, Next.js, Tailwind CSS, Flutter
+- **Backend and data:** Node.js, Express, FastAPI, PHP, Java, PostgreSQL, Supabase, MySQL
+- **Testing:** Playwright, Vitest, pytest
+- **Machine learning:** scikit-learn, TensorFlow/Keras, YOLOv8, OpenCV, Streamlit
