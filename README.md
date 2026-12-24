@@ -18,7 +18,7 @@ I build web platforms with Next.js and Supabase, Flutter apps, and small tools t
 
 ## More projects
 
-- [TAR UMT AI Chatbot](https://github.com/chunjie0213-ai/tarumt-ai-chatbot) (solo): offline desktop assistant that answers campus questions, built with Keras and Tkinter.
+- [TAR UMT AI Chatbot](https://github.com/chunjie0213-ai/tarumt-ai-chatbot) (team of 3): offline desktop assistant that answers campus questions, built with Keras and Tkinter. Each of us trained a different algorithm. My neural network scored best, so the app uses it.
 - [Obesity Level Prediction](https://github.com/chunjie0213-ai/obesity-level-prediction) (team): four tree-based models compared in a Streamlit app. I built the decision tree.
 - [Library Management System](https://github.com/chunjie0213-ai/TARUMT-Library-System) (team of 4): Java console app built on our own hash map and linked list. I built borrowing and booking.
 - [HomeZ](https://github.com/chunjie0213-ai/homez-ecommerce) (team of 5): PHP and MySQL shop. I built user management.
