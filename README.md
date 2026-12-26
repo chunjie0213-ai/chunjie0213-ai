@@ -2,7 +2,7 @@
 
 Software Engineering (Honours) student at TAR UMT, Kuala Lumpur, graduating in November 2027. First place, TAR UMT Top Coder 2026.
 
-I build web platforms with Next.js and Supabase, Flutter apps, and small tools that automate everyday work. I am looking for a software engineering, full-stack, backend or QA automation internship from June to November 2027.
+I build web platforms with Next.js and Supabase, Flutter apps, and small tools that automate everyday work. I am looking for a software engineering, full-stack, backend or QA automation internship from June to October 2027.
 
 [Portfolio](https://tanchunjie.vercel.app) · [LinkedIn](https://www.linkedin.com/in/tanchunjie-profile) · chunjie0213@gmail.com
 
