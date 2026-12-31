@@ -28,8 +28,7 @@ I build web platforms with Next.js and Supabase, Flutter apps, and small tools t
 
 [deskbridge-acp](https://github.com/chunjie0213-ai/deskbridge-acp) (solo): an unofficial bridge that lets a code editor use the Gemini desktop app on a Mac as its coding agent. Written in Python with the standard library only. Tested with Orca.
 
-Pull requests to [GeminiDock](https://github.com/hejingzhouai/geminidock), a macOS command-line and MCP bridge for the Gemini desktop app. They fix model switching and new conversations when the app runs in English:
-[#23](https://github.com/hejingzhouai/geminidock/pull/23), [#24](https://github.com/hejingzhouai/geminidock/pull/24) and [#25](https://github.com/hejingzhouai/geminidock/pull/25).
+Three merged pull requests to [GeminiDock](https://github.com/hejingzhouai/geminidock), a macOS command-line and MCP bridge for the Gemini desktop app, released in [v1.5.0](https://github.com/hejingzhouai/geminidock/releases/tag/v1.5.0). They fix model switching when the app runs in English ([#23](https://github.com/hejingzhouai/geminidock/pull/23)), make new conversations use the chosen model ([#24](https://github.com/hejingzhouai/geminidock/pull/24)), and stop a pinned chat from being mistaken for a new one ([#25](https://github.com/hejingzhouai/geminidock/pull/25)).
 
 ## Tools I use
 
